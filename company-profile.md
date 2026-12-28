@@ -8,6 +8,7 @@ Official public reference for journalists, software directories, integration par
 
 * **Product Name:** Apex
 * **Legal Entity:** Apex Sciences, Inc. (Delaware C Corporation, United States)
+* **Founded:** April 14, 2026
 * **Registered Address:**
   10200 S Roberts Rd Unit 4211
   Palos Hills, Illinois 60465-1539
