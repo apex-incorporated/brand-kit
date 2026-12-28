@@ -87,6 +87,9 @@ Apex connects to commerce, billing, advertising, CRM, and analytics platforms in
 
 ## Official Profiles & Open-Source Packages
 
+### Verified Marketplace Listings
+* **Stripe App Marketplace:** https://marketplace.stripe.com/apps/apex
+
 ### Social & Organization Profiles
 * **GitHub:** https://github.com/apex-incorporated
 * **LinkedIn:** https://linkedin.com/company/apexsciencesinc
